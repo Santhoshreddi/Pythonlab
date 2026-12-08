@@ -1,0 +1,10 @@
+#operator precedence
+print("25331A05N8")
+print("1.",5+3*2)
+print("2.",2*3**2)
+print("3.",2**3**2)
+print("4.",(2**3)**2)
+print("5.",5*3+2)
+print("6.",2**3*2)
+print("7.",2**2**3)
+print("8.",2**(3**2))
